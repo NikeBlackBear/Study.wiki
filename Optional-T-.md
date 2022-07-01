@@ -1,0 +1,15 @@
+Null을 간접적으로 다루기 위함
+- NPE 위험..
+- Null Check if문 사용으로 소스가 지저분해 지는 것을 방지함.
+
+Null을 래핑하는 느낌?
+
+
+Optional<T> 생성.
+`
+String str = "Example";
+Optional<String> value = Optional.of(str);
+Optional<String> value2 = Optional.of("Example");
+Optional<String> NullAblevalue = Optional.ofNullable(null);
+
+`
