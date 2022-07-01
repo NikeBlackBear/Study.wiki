@@ -1,4 +1,4 @@
-* 빨강
+* [Home](https://github.com/NikeBlackBear/Study/wiki)
   * 녹색
     * 파랑
 
