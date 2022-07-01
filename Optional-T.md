@@ -14,7 +14,7 @@ Optional<String> value2 = Optional.of("Example");
 Optional<String> NullAblevalue = Optional.ofNullable(null);
 ```
 
-값 가져오기
+Optional 값 가져오기
 ```Java
         String str1 = value.get();
         String str2 = value.orElse("");
@@ -27,3 +27,12 @@ Optional<String> NullAblevalue = Optional.ofNullable(null);
 
         nullAbleValue.ifPresent(System.out :: println);
 ```
+
+ifPresnet()  -> null이 아닐때만 실행
+
+기본형은 지원함.
+OptionalInt
+OptionalLong
+OptionalDouble
+etc...
+
