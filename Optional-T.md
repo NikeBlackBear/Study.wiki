@@ -8,7 +8,7 @@ Null을 래핑하는 느낌?
 Optional<T> 생성.
 
 `String str = "Example";
-`Optional<String> value = Optional.of(str);
-`Optional<String> value2 = Optional.of("Example");
-`Optional<String> NullAblevalue = Optional.ofNullable(null);
+Optional<String> value = Optional.of(str);
+Optional<String> value2 = Optional.of("Example");
+Optional<String> NullAblevalue = Optional.ofNullable(null);`
 
