@@ -3,5 +3,6 @@
 
 # 02. Adapter
 Wrapper 패턴으로 불리기도 하며, 한번 포장하여 다른 용도로 사용할 수 있게 교환해 주는 것.
-Class를 이용하는 방법
-Instance를 이용하는 방법
+
+Class를 이용하는 방법.
+Instance를 이용하는 방법.
