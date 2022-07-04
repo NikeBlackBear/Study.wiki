@@ -34,8 +34,7 @@ public class Main {
 
 # 02. JAVA에서 제공하는 함수형 인터페이스
 > [java.lang.funcation](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html) 패키지
-
-> 자바에서 미리 정의해둔 자주 사용할만한 함수 인터페이스
+ > 자바에서 미리 정의해둔 자주 사용할만한 함수 인터페이스
 
 - Function<T, R> 
   - apply()
