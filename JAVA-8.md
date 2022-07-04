@@ -4,7 +4,7 @@
 - anonymous class 와 함께 사용하기 편함.
 - 함수형 프로그래밍에 응용.
 
->InterFace
+**InterFace**
 ```JAVA
 @FunctionalInterface
 public interface RunSomething {
@@ -13,7 +13,7 @@ public interface RunSomething {
 }
 ```
 
->Main Class
+**Main Class**
 ```JAVA
 public class Main {
     public static void main(String[] args) {
