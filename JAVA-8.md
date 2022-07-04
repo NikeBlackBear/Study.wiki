@@ -70,7 +70,6 @@ public class Main {
         Function<Integer, Integer> plus10AndMutiply = plus10_2.andThen(multiply2);
         System.out.println(plus10AndMutiply.apply(10));
 
-
         System.out.println("------------BiFunction------------");
         BiFunction<Integer,Integer,Integer> sum = (i,j) -> i+j;
         System.out.println(sum.apply(10,20));
