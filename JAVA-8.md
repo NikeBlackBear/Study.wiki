@@ -1,5 +1,5 @@
 # 01. 함수형 인터페이스 (Functional Interface)
-**Interface 내부에 Abstract method 한 개만 존재.**
+>**Interface 내부에 Abstract method 한 개만 존재.**
 - @FunctionalInterface : Java 내부에서 지원하는 annotation 실수로 여러개의 추상 메소드를 생성하는 것을 막아줌.
 - anonymous class 와 함께 사용하기 편함.
 - 함수형 프로그래밍에 응용.
@@ -33,8 +33,8 @@ public class Main {
 ```
 
 # 02. JAVA에서 제공하는 함수형 인터페이스
-**[java.lang.funcation](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html) 패키지 **   
- ** 자바에서 미리 정의해둔 자주 사용할만한 함수 인터페이스**
+>**[java.lang.funcation](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html) 패키지    
+>자바에서 미리 정의해둔 자주 사용할만한 함수 인터페이스**
 
 - Function<T, R> 
   - apply()
